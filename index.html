@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SUSHI AMI — японский ресторан</title>
+  <meta name="description" content="Японский ресторан SUSHI AMI: роллы, сашими, рамен и горячее. 19 столиков в зале, 6 на веранде, 7 VIP-комнат, прогулка по ресторану в 3D и бронирование.">
+  <meta name="theme-color" content="#6b0f26">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="./img/hero-nigiri.webp" media="(min-width: 761px)">
+  <link rel="preload" as="image" href="./img/hero-nigiri-s.webp" media="(max-width: 760px)">
+  <script type="module" crossorigin src="./assets/index-ByY_YFs6.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/core-Hwtreju2.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CAh_UVyo.css">
+</head>
+<body>
+  <a class="skip" href="#about">К содержанию</a>
+
+  <header class="nav" data-tone="dark">
+    <a class="nav__brand" href="#home" data-nav aria-label="SUSHI AMI, на главную">SUSHI AMI</a>
+    <button class="nav__burger" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><b class="vh">Разделы</b></button>
+    <nav class="nav__links" id="nav-links" aria-label="Разделы сайта">
+      <span class="nav__ink" aria-hidden="true"></span>
+      <a href="#home" data-nav>Главная</a>
+      <a href="#menu" data-nav>Меню</a>
+      <a href="#about" data-nav>О ресторане</a>
+      <a href="#restaurant" data-nav>3D-ресторан</a>
+      <a class="nav__book" href="#booking" data-nav>Забронировать столик</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="stage" id="stage">
+      <div class="stage__sticky">
+        <canvas class="stage__canvas" aria-hidden="true"></canvas>
+
+        <h1 class="title" aria-label="SUSHI AMI">
+          <span class="title__word" aria-hidden="true">SUSHI</span> <span class="title__word" aria-hidden="true">AMI</span>
+        </h1>
+        <div class="float float--roll" aria-hidden="true"><img src="./img/hero-roll.webp" alt="" width="760" height="308"></div>
+        <div class="float float--hero"><picture><source media="(max-width: 760px)" srcset="./img/hero-nigiri-s.webp"><img src="./img/hero-nigiri.webp" alt="Два нигири с лососем" width="1700" height="975" fetchpriority="high"></picture></div>
+        <div class="float float--tuna" aria-hidden="true"><img src="./img/hero-tuna.webp" alt="" width="700" height="467"></div>
+
+        <div class="boxcopy">
+          <h2 class="boxcopy__h">Меню лежит внутри</h2>
+          <p class="boxcopy__p" data-hint></p>
+          <button class="btn btn--quiet" type="button" data-open-menu>Открыть меню сразу</button>
+        </div>
+
+        <section class="menu" aria-label="Меню ресторана" hidden></section>
+      </div>
+
+      <section class="hero" id="home" aria-label="Главная">
+        <div class="hero__text">
+          <p class="hero__h">Японский ресторан, который открывают руками</p>
+          <p class="hero__p">Роллы, сашими, рамен и горячее. Девятнадцать столиков в зале, шесть на веранде и семь отдельных VIP-комнат.</p>
+        </div>
+        <div class="hero__cta">
+          <a class="btn btn--rice" href="#booking" data-nav>Забронировать столик</a>
+          <a class="btn btn--glass" href="#menu" data-nav data-only-scroll>Открыть коробку</a>
+        </div>
+      </section>
+      <div class="stage__anchor" id="menu"></div>
+    </div>
+
+    <section class="about" id="about" aria-labelledby="about-h">
+      <canvas class="about__net" aria-hidden="true"></canvas>
+      <h2 class="about__h" id="about-h">Ами по-японски значит «сеть». Рыбак поднимает ею улов, а у нас она держит вместе зал, открытую кухню и семь тихих комнат.</h2>
+      <div class="about__rows"></div>
+    </section>
+
+    <section class="walk" id="restaurant" aria-labelledby="walk-h"></section>
+    <section class="book" id="booking" aria-labelledby="book-h"></section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__top">
+      <nav aria-label="Разделы внизу страницы"><a href="#home" data-nav>Главная</a><a href="#menu" data-nav>Меню</a><a href="#about" data-nav>О ресторане</a><a href="#restaurant" data-nav>3D-ресторан</a><a href="#booking" data-nav>Забронировать столик</a></nav>
+      <p class="foot__note">Демонстрационный сайт. Брони сохраняются только в вашем браузере, оплата не проводится.</p>
+    </div>
+    <p class="foot__word" aria-hidden="true">SUSHI AMI</p>
+  </footer>
+  <div class="tip" role="status" aria-live="polite"><span></span></div>
+</body>
+</html>
